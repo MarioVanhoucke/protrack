@@ -2,7 +2,7 @@
 
 **Data-driven project management: baseline scheduling, schedule risk analysis, project control, and the analysis of data from past projects.**
 
-**Open ProTrack: [mariovanhoucke.github.io/protrack](https://mariovanhoucke.github.io/protrack)**
+**Open ProTrack: [protrack.or-as.be](https://protrack.or-as.be)**
 
 ProTrack runs in your web browser. Nothing to install, and your project files never leave your computer. In Chrome or Edge you can also install it as an app with the install button in the address bar. The website always has the latest version.
 
