@@ -1,6 +1,6 @@
 // ProTrack service worker: lets the app be installed and open without a connection.
 // Always asks the website first (so users get the latest version), and falls back
-// to the stored copy when offline. 4.0.0 is filled in when the site is published.
+// to the stored copy when offline. 4.0.1 is filled in when the site is published.
 const CACHE = 'protrack-__VERSION__'
 const FILES = ['./', './index.html', './favicon.svg', './icon-192.png', './icon-512.png', './manifest.webmanifest']
 
